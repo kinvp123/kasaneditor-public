@@ -1,0 +1,7 @@
+[gd_resource type="Theme" format=3 uid="uid://cdiaala02d8j4"]
+
+[ext_resource type="FontFile" uid="uid://bw21k0sbsydno" path="res://Resources/CommitMono-400-Regular.otf" id="1_yqvci"]
+
+[resource]
+default_font = ExtResource("1_yqvci")
+Window/colors/title_color = Color(0.875, 0.875, 0.875, 1)
