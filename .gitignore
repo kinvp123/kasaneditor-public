@@ -2,7 +2,7 @@
 ~*.dll
 
 # Kasaneditor charts ignore
-Kasaneditor/Charts/
+/Kasaneditor/Charts/
 
 # Godot 4+ specific ignores
 .godot/
