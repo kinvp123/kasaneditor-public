@@ -1,0 +1,34 @@
+[gd_scene format=3 uid="uid://bh80lp24f47kw"]
+
+[ext_resource type="ArrayMesh" uid="uid://ddcxekaow5sp8" path="res://roblo rig/rig.obj" id="1"]
+[ext_resource type="Texture2D" uid="uid://dnwsauccafikp" path="res://roblo rig/Rig1_diff.png" id="2"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_crd4o"]
+size = Vector3(0.163818, 0.503906, 0.303711)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_gra87"]
+diffuse_mode = 3
+albedo_texture = ExtResource("2")
+
+[node name="player" type="RigidBody3D" unique_id=1219491391]
+mass = 2.0
+lock_rotation = true
+contact_monitor = true
+max_contacts_reported = 1
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=994579853]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.00639141, 0.254324, -0.0241699)
+shape = SubResource("BoxShape3D_crd4o")
+
+[node name="Rig" type="MeshInstance3D" parent="." unique_id=1991292951]
+transform = Transform3D(-5.16102e-09, 0, -0.11807, 0, 0.11807, 0, 0.11807, 0, -5.16102e-09, 0, 0, 0)
+mesh = ExtResource("1")
+skeleton = NodePath("../../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_gra87")
+
+[node name="Rig2" type="MeshInstance3D" parent="." unique_id=188894009]
+transform = Transform3D(-0.0298756, 0, -0.114228, 0, 0.11807, 0, 0.114228, 0, -0.0298756, 0, 0, 0)
+visible = false
+mesh = ExtResource("1")
+skeleton = NodePath("../../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_gra87")

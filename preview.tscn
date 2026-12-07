@@ -1,0 +1,42 @@
+[gd_scene load_steps=3 format=3 uid="uid://b0o3ly88m1sc4"]
+
+[ext_resource type="Texture2D" uid="uid://wcseii1ermlw" path="res://note.png" id="1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wnska"]
+bg_color = Color(1, 1, 1, 0.5)
+
+[node name="preview" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="lanes" type="Panel" parent="."]
+modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = -1
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -230.0
+offset_bottom = 160.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Node2D" type="Node2D" parent="lanes"]
+
+[node name="Note" type="Sprite2D" parent="lanes/Node2D"]
+scale = Vector2(1.335, 1.335)
+texture = ExtResource("1")
+
+[node name="hitline" type="Panel" parent="."]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = 425.0
+offset_right = 433.0
+offset_bottom = -230.0
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_wnska")

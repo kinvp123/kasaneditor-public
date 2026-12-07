@@ -1,0 +1,113 @@
+[gd_scene format=3 uid="uid://dsoes4u2cxk53"]
+
+[ext_resource type="Script" uid="uid://ca4rg6531t2l1" path="res://basenote.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://wcseii1ermlw" path="res://note.png" id="2"]
+[ext_resource type="Texture2D" uid="uid://di26mom5vqsw8" path="res://gimmick.png" id="3"]
+[ext_resource type="Texture2D" uid="uid://cqvoe22lxhgbj" path="res://catch.png" id="4"]
+[ext_resource type="Texture2D" uid="uid://b6a6fgkgo6my0" path="res://release.png" id="5"]
+[ext_resource type="Texture2D" uid="uid://0vj5ecnhfx5d" path="res://mines.png" id="6"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8wiea"]
+bg_color = Color(1, 1, 1, 0.501961)
+corner_radius_top_right = 128
+corner_radius_bottom_right = 128
+anti_aliasing = false
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_1b1lm"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i0al6"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_d2v57"]
+radius = 24.0
+
+[node name="basenote" type="Node2D" unique_id=1469205775]
+physics_interpolation_mode = 2
+modulate = Color(1, 1, 1, 0.9)
+script = ExtResource("1")
+
+[node name="long" type="Button" parent="." unique_id=296090625]
+process_mode = 4
+offset_top = -25.0
+offset_right = 250.0
+offset_bottom = 25.0
+mouse_filter = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_8wiea")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_8wiea")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8wiea")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_8wiea")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_8wiea")
+theme_override_styles/focus = SubResource("StyleBoxFlat_8wiea")
+disabled = true
+button_mask = 0
+
+[node name="Note" type="Sprite2D" parent="." unique_id=1326851799]
+process_mode = 4
+z_index = 2
+texture = ExtResource("2")
+
+[node name="Gimmick" type="Sprite2D" parent="." unique_id=476940273]
+process_mode = 4
+visible = false
+z_index = 2
+texture = ExtResource("3")
+
+[node name="Catch" type="Sprite2D" parent="." unique_id=1169944869]
+process_mode = 4
+visible = false
+modulate = Color(1, 1, 0, 1)
+z_index = 2
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("4")
+
+[node name="Release" type="Sprite2D" parent="." unique_id=1260217742]
+process_mode = 4
+visible = false
+z_index = 2
+texture = ExtResource("5")
+
+[node name="Mine" type="Sprite2D" parent="." unique_id=953266588]
+process_mode = 4
+visible = false
+z_index = 2
+texture = ExtResource("6")
+
+[node name="note" type="Button" parent="." unique_id=2068702094]
+self_modulate = Color(1, 1, 1, 0)
+offset_left = -34.0
+offset_top = -33.0
+offset_right = 34.0
+offset_bottom = 34.0
+focus_mode = 0
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_1b1lm")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_1b1lm")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_1b1lm")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_1b1lm")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_1b1lm")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_1b1lm")
+
+[node name="del" type="Button" parent="note" unique_id=1286546849]
+self_modulate = Color(1, 1, 1, 0)
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+focus_mode = 0
+mouse_filter = 1
+mouse_default_cursor_shape = 2
+theme_override_styles/normal = SubResource("StyleBoxEmpty_i0al6")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_i0al6")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_i0al6")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_i0al6")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_i0al6")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_i0al6")
+button_mask = 2
+
+[node name="collision" type="Area2D" parent="note" unique_id=718368474]
+monitoring = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="note/collision" unique_id=2011460765]
+position = Vector2(34, 33)
+shape = SubResource("CircleShape2D_d2v57")

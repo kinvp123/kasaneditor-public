@@ -1,0 +1,6 @@
+# Exported from Godot Engine
+
+newmtl Rig1Mtl
+Kd 1.000000 1.000000 1.000000
+Ks 1.000000 1.000000 1.000000
+map_Kd Rig1_diff.png

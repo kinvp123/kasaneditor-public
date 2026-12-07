@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://cy3m5xqwd0s1t"]
+
+[ext_resource type="Script" uid="uid://2bxbuwbuop1r" path="res://audio_player.gd" id="1"]
+
+[node name="AudioPlayer" type="Node"]
+script = ExtResource("1")
+stream = "res://base.mp3"
+playing = true

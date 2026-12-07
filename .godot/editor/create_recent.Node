@@ -1,0 +1,14 @@
+Node
+VBoxContainer
+AudioStreamPlayer
+Label
+HBoxContainer
+HSeparator
+Button
+ScrollContainer
+OptionButton
+TextureRect
+AspectRatioContainer
+LineEdit
+SpinBox
+CheckButton

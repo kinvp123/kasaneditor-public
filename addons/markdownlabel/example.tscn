@@ -1,0 +1,95 @@
+[gd_scene load_steps=15 format=3 uid="uid://bka0d50qmnb8y"]
+
+[ext_resource type="Script" uid="uid://cyy46x5uvu4lh" path="res://addons/markdownlabel/example.gd" id="1"]
+[ext_resource type="Script" uid="uid://blgcaumqlnjoc" path="res://addons/markdownlabel/markdownlabel.gd" id="2"]
+[ext_resource type="Script" uid="uid://dk45l05xallnf" path="res://addons/markdownlabel/header_formats/h1_format.gd" id="3"]
+[ext_resource type="Script" uid="uid://drpkonciscde1" path="res://addons/markdownlabel/header_formats/h2_format.gd" id="4"]
+[ext_resource type="Script" uid="uid://dxnoqm6cwt3p0" path="res://addons/markdownlabel/header_formats/h3_format.gd" id="5"]
+[ext_resource type="Script" uid="uid://d0wqv5ikkl1xj" path="res://addons/markdownlabel/header_formats/h4_format.gd" id="6"]
+[ext_resource type="Script" uid="uid://ctnvtyd7q5t32" path="res://addons/markdownlabel/header_formats/h5_format.gd" id="7"]
+[ext_resource type="Script" uid="uid://ybgu7pu18kih" path="res://addons/markdownlabel/header_formats/h6_format.gd" id="8"]
+
+[sub_resource type="Resource" id="Resource_6m3co"]
+script = ExtResource("3")
+resource_local_to_scene = true
+font_size = 2.285
+is_bold = false
+is_italic = false
+is_underlined = false
+override_font_color = false
+font_color = Color(1, 1, 1, 1)
+
+[sub_resource type="Resource" id="Resource_wea0m"]
+script = ExtResource("4")
+resource_local_to_scene = true
+font_size = 1.714
+is_bold = false
+is_italic = false
+is_underlined = false
+override_font_color = false
+font_color = Color(1, 1, 1, 1)
+
+[sub_resource type="Resource" id="Resource_20clu"]
+script = ExtResource("5")
+resource_local_to_scene = true
+font_size = 1.428
+is_bold = false
+is_italic = false
+is_underlined = false
+override_font_color = false
+font_color = Color(1, 1, 1, 1)
+
+[sub_resource type="Resource" id="Resource_8x03b"]
+script = ExtResource("6")
+resource_local_to_scene = true
+font_size = 1.142
+is_bold = false
+is_italic = false
+is_underlined = false
+override_font_color = false
+font_color = Color(1, 1, 1, 1)
+
+[sub_resource type="Resource" id="Resource_i7cxd"]
+script = ExtResource("7")
+resource_local_to_scene = true
+font_size = 1.0
+is_bold = false
+is_italic = false
+is_underlined = false
+override_font_color = false
+font_color = Color(1, 1, 1, 1)
+
+[sub_resource type="Resource" id="Resource_01xrd"]
+script = ExtResource("8")
+resource_local_to_scene = true
+font_size = 0.857
+is_bold = false
+is_italic = false
+is_underlined = false
+override_font_color = false
+font_color = Color(1, 1, 1, 1)
+
+[node name="Example" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1")
+
+[node name="MarkdownLabel" type="RichTextLabel" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+bbcode_enabled = true
+script = ExtResource("2")
+h1 = SubResource("Resource_6m3co")
+h2 = SubResource("Resource_wea0m")
+h3 = SubResource("Resource_20clu")
+h4 = SubResource("Resource_8x03b")
+h5 = SubResource("Resource_i7cxd")
+h6 = SubResource("Resource_01xrd")

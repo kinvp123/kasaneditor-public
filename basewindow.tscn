@@ -1,0 +1,235 @@
+[gd_scene load_steps=5 format=3 uid="uid://dsiners40cqyn"]
+
+[ext_resource type="Script" uid="uid://dhkawn1od1nns" path="res://basewindow.gd" id="1"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_82av8"]
+content_margin_left = 6.0
+content_margin_top = 2.0
+content_margin_right = 6.0
+content_margin_bottom = 2.0
+bg_color = Color(1, 1, 1, 1)
+expand_margin_left = 2.0
+expand_margin_right = 2.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_rrx3d"]
+bg_color = Color(0.569486, 0.675569, 0.885261, 1)
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_i4eqe"]
+
+[node name="window" type="VBoxContainer"]
+offset_right = 390.0
+offset_bottom = 472.0
+theme_override_constants/separation = -1
+script = ExtResource("1")
+
+[node name="windowtitle" type="Label" parent="."]
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_82av8")
+theme_override_styles/focus = SubResource("StyleBoxFlat_82av8")
+text = "WindowName"
+
+[node name="minmax" type="Button" parent="windowtitle"]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -43.0
+grow_horizontal = 0
+grow_vertical = 2
+focus_mode = 0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_styles/normal = SubResource("StyleBoxFlat_rrx3d")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxFlat_rrx3d")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_rrx3d")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxFlat_rrx3d")
+theme_override_styles/hover = SubResource("StyleBoxFlat_rrx3d")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxFlat_rrx3d")
+theme_override_styles/hover_pressed = SubResource("StyleBoxFlat_rrx3d")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxFlat_rrx3d")
+theme_override_styles/disabled = SubResource("StyleBoxFlat_rrx3d")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxFlat_rrx3d")
+theme_override_styles/focus = SubResource("StyleBoxFlat_rrx3d")
+text = "🗕"
+
+[node name="contents" type="Control" parent="."]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="bg" type="ColorRect" parent="contents"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.0470588, 0.0470588, 0.0470588, 1)
+
+[node name="bg2" type="ColorRect" parent="contents/bg"]
+show_behind_parent = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_right = 2.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="bottomresize" type="Button" parent="contents/bg"]
+layout_mode = 1
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -8.0
+offset_bottom = 8.0
+grow_horizontal = 2
+grow_vertical = 0
+focus_mode = 0
+mouse_default_cursor_shape = 9
+theme_override_styles/normal = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_i4eqe")
+
+[node name="leftresize" type="Button" parent="contents/bg"]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_right = 8.0
+grow_vertical = 2
+focus_mode = 0
+mouse_default_cursor_shape = 10
+theme_override_styles/normal = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_i4eqe")
+
+[node name="rightresize" type="Button" parent="contents/bg"]
+layout_mode = 1
+anchors_preset = 11
+anchor_left = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -8.0
+offset_right = 5.0
+grow_horizontal = 0
+grow_vertical = 2
+focus_mode = 0
+mouse_default_cursor_shape = 10
+theme_override_styles/normal = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_i4eqe")
+
+[node name="cornerresizeright" type="Button" parent="contents/bg"]
+custom_minimum_size = Vector2(7, 7)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -2.0
+offset_top = -2.0
+offset_right = 5.0
+offset_bottom = 5.0
+grow_horizontal = 0
+grow_vertical = 0
+focus_mode = 0
+mouse_default_cursor_shape = 12
+theme_override_styles/normal = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_i4eqe")
+
+[node name="cornerresizeleft" type="Button" parent="contents/bg"]
+custom_minimum_size = Vector2(7, 7)
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = -5.0
+offset_top = -2.0
+offset_right = 2.0
+offset_bottom = 5.0
+grow_vertical = 0
+focus_mode = 0
+mouse_default_cursor_shape = 11
+theme_override_styles/normal = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_i4eqe")
+
+[node name="cornerresizeright" type="Button" parent="contents/bg/cornerresizeleft"]
+custom_minimum_size = Vector2(7, 7)
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = 7.0
+offset_bottom = 7.0
+grow_horizontal = 0
+grow_vertical = 0
+focus_mode = 0
+mouse_default_cursor_shape = 10
+theme_override_styles/normal = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/normal_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/pressed = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/pressed_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_pressed = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/hover_pressed_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/disabled = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/disabled_mirrored = SubResource("StyleBoxEmpty_i4eqe")
+theme_override_styles/focus = SubResource("StyleBoxEmpty_i4eqe")
+
+[connection signal="gui_input" from="windowtitle" to="." method="_on_windowtitle_gui_input"]
+[connection signal="pressed" from="windowtitle/minmax" to="." method="_on_minmax_pressed"]
+[connection signal="button_down" from="contents/bg/bottomresize" to="." method="_on_bottomresize_button_down"]
+[connection signal="button_down" from="contents/bg/leftresize" to="." method="_on_leftresize_button_down"]
+[connection signal="button_down" from="contents/bg/rightresize" to="." method="_on_rightresize_button_down"]
+[connection signal="button_down" from="contents/bg/cornerresizeright" to="." method="_on_cornerresizeright_button_down"]
+[connection signal="button_down" from="contents/bg/cornerresizeleft" to="." method="_on_cornerresizeleft_button_down"]

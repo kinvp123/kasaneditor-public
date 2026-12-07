@@ -1,0 +1,9 @@
+# Exported from Godot Engine
+
+newmtl 8ths1Mtl
+Kd 0.000000 0.000000 0.000000
+Ks 1.000000 1.000000 1.000000
+
+newmtl Tailhead1Mtl
+Kd 0.034230 0.116576 0.645555
+Ks 1.000000 1.000000 1.000000

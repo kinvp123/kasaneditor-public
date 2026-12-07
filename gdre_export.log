@@ -1,0 +1,99 @@
+GDRE Tools v2.5.0
+Windows 10.0.26200, NVIDIA GeForce RTX 3050 Laptop GPU, vulkan
+Opening file: C:/Users/Admin/Downloads/beta 0.7 brokenbroken/newenginetest.exe
+Loaded 189 imported files
+Detected Engine Version: 4.5.1
+Detected Bytecode Revision: 4.5.0-stable (ebc36a7)
+Verified 386 files, no errors detected!
+Extracted 386 files, no errors detected!
+Recreating plugin configs...
+No plugin download url found for plugin lua-gdextension, hashes: 1bd4767b6fe67efbcdec014909b19c28
+
+Exporting scenes...
+*** Exporting 2 scenes took 0.25s
+
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     52
+Failed scripts:                         0
+Imported resources for export session:  189
+Successfully converted:                 188
+Lossy:                                  17
+Rewrote metadata:                       112
+Non-importable conversions:             1
+Not converted:                          0
+Failed conversions:                     1
+-------------
+
+------
+
+The following files were converted and saved to a non-original path, but did not have their import data rewritten.
+These files will not be re-imported when loading the project.
+res://.godot/imported/you tried.fbx-2300e25235650b98128b825073b53f18.scn to res://.assets/you tried.glb
+------
+
+Failed conversions:
+* res://basegameplay/lester3ddef/Lester _D.dae
+  * Errors during GLTF conversion
+  * Errors:
+    ** Errors during GLTF conversion:
+    ERROR: glTF: Tried to export a MeshInstance3D node named Circle_009, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Circle_006, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Plane_008, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Plane_007, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Gear_001, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Plane_006, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Plane_005, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Cube_005, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Cube_004, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Cube_003, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Circle_005, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Plane_004, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Cube_002, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Cube_001, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Circle_004, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Circle_003, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Circle_002, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Circle_001, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Circle, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Cube, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Plane_003, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Plane_002, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Plane_001, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+    ERROR: glTF: Tried to export a MeshInstance3D node named Plane, but it has no mesh. This node will be exported without a mesh.
+       at: GLTFDocument::_convert_mesh_to_gltf (modules\gltf\gltf_document.cpp:4022)
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 4.5.1 to edit the project.
+
+*******************************************************************************
